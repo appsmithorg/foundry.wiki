@@ -1,0 +1,1 @@
+![logo](https://github.com/appsmithorg/appsmith/raw/release/static/appsmith_logo_white.png)
